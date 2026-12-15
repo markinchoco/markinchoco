@@ -3,33 +3,250 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Literary interests and writing by Mark Inchoco.">
+  <meta name="description" content="Selected published fiction, poetry, criticism, essays, interviews, and scholarship by Mark Inchoco.">
   <meta name="theme-color" content="#ffffff">
   <title>Writing — Mark Inchoco</title>
   <link rel="stylesheet" href="style.css">
+  <style>
+    .publication-section {
+      border-top: 1px solid #242424;
+      grid-template-columns: minmax(155px, .31fr) minmax(0, 1fr);
+      padding-block: 27px 33px;
+      gap: 32px;
+    }
+    .publication-section .section-label {
+      font-family: var(--sans);
+      font-size: 15px;
+      font-weight: 700;
+      line-height: 1.35;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: #151515;
+      padding-top: 5px;
+    }
+    .publication-group { min-width: 0; }
+    .publication-block + .publication-block { margin-top: 28px; }
+    .publication-name {
+      font-family: var(--serif);
+      font-size: 25px;
+      font-weight: 400;
+      font-style: italic;
+      line-height: 1.2;
+      letter-spacing: -.025em;
+      color: #151515;
+      margin-bottom: 6px;
+    }
+    .publications { list-style: none; margin: 0; padding: 0; }
+    .publications li {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 20px;
+      align-items: baseline;
+      padding: 9px 0 11px;
+      border-bottom: 1px solid var(--line);
+    }
+    .publications li:last-child { border-bottom: 0; padding-bottom: 3px; }
+    .publications a, .pub-title {
+      font-family: var(--body);
+      color: #141414;
+      font-size: 17px;
+      font-weight: 600;
+      line-height: 1.45;
+      text-decoration: none;
+      overflow-wrap: anywhere;
+    }
+    .publications a:hover, .publications a:focus-visible {
+      text-decoration: underline;
+      text-underline-offset: .2em;
+    }
+    .pub-date {
+      color: #595959;
+      font-family: var(--sans);
+      font-size: 13px;
+      line-height: 1.4;
+      font-weight: 400;
+      text-align: right;
+      white-space: normal;
+      max-width: 170px;
+    }
+    .publication-note { margin-top: 11px; font-size: 14px; color: var(--secondary); font-style: italic; }
+    @media (max-width: 710px) {
+      .publication-section { grid-template-columns: 1fr; gap: 17px; padding-block: 23px 28px; }
+      .publication-section .section-label { padding-top: 0; }
+      .publication-name { font-size: 23px; }
+    }
+    @media (max-width: 560px) {
+      .publications li { grid-template-columns: 1fr; gap: 4px; }
+      .pub-date { text-align: left; max-width: none; }
+    }
+  </style>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header class="site-header wrap">
     <a class="wordmark" href="index.html">Mark Inchoco</a>
-    <nav aria-label="Main navigation"><a href="index.html">About</a><a href="writing.html" aria-current="page">Writing</a><a href="composition.html">Composition</a><a href="conducting.html">Conducting</a><a href="music.html">Music</a><a href="contact.html">Contact</a></nav>
+    <nav aria-label="Main navigation"><a href="index.html">About</a><a href="writing.html" aria-current="page">Writing</a><a href="composition.html">Composition</a><a href="conducting.html">Conducting</a><a href="music.html">Music</a><a href="media.html">Press &amp; Media</a><a href="contact.html">Contact</a></nav>
   </header>
   <main class="wrap" id="main">
 
     <section class="page-heading">
       <h1>Writing</h1>
-      <p class="lead">Fiction, essays, and the intersection of literature and music.</p>
+      <p class="lead">Fiction, poetry, book reviews, film criticism, essays, and music scholarship.</p>
+      <p>Mark Inchoco’s writing has appeared in <em>Salarakas</em>, <em>Faucet Magazine</em>, <em>Bedfellows</em>, <em>The 33rd</em>, <em>Cinedork</em>, <em>The Elitist Magazine</em>, <em>Library Journal</em>, Temple University’s <em>Correspondence Corner</em>, and <em>A Year in Philly</em>. His literary work also extends to libretti.</p>
     </section>
-    <section class="detail-section">
-      <h2 class="section-label">Literary practice</h2>
-      <div class="prose">
-        <p>Mark Inchoco’s literary interests span fiction, personal essays, and criticism. He is particularly interested in classical music, cinema, literature, and visual art.</p>
-        <p>He holds a degree in English from Temple University and a graduate degree in Historical Musicology from the University of California, Riverside. His writing practice also extends to opera and the libretto.</p>
+    <section class="detail-section publication-section">
+      <h2 class="section-label">Fiction</h2>
+      <div class="publication-group">
+        <div class="publication-block">
+          <h3 class="publication-name">Salarakas</h3>
+          <ul class="publications">
+            <li><span class="pub-title">Letting Go</span><span class="pub-date">No. 16 · Helsinki<br>December 2021</span></li>
+          </ul>
+        </div>
+        <div class="publication-block">
+          <h3 class="publication-name">Faucet Magazine</h3>
+          <ul class="publications">
+            <li><a href="https://www.magcloud.com/browse/issue/47253">The Geisha</a><span class="pub-date">The First Issue<br><time datetime="2010-01-11">Jan 11, 2010</time></span></li>
+          </ul>
+        </div>
       </div>
     </section>
-    <section class="detail-section">
-      <h2 class="section-label">Collaborations</h2>
-      <div class="prose">
+    <section class="detail-section publication-section">
+      <h2 class="section-label">Poetry</h2>
+      <div class="publication-group">
+        <div class="publication-block">
+          <h3 class="publication-name">Bedfellows</h3>
+          <ul class="publications">
+            <li><a href="https://www.bedfellowsmagazine.com/old-lovers1.html">The Alluring Prospect of Regular Sex</a><span class="pub-date">Spring 2014</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section class="detail-section publication-section">
+      <h2 class="section-label">Essays</h2>
+      <div class="publication-group">
+        <div class="publication-block">
+          <h3 class="publication-name">A Year in Philly</h3>
+          <ul class="publications">
+            <li><a href="https://www.ayearinphilly.com/entries/mci">MCI</a></li>
+          </ul>
+        </div>
+        <div class="publication-block">
+          <h3 class="publication-name">The 33rd</h3>
+          <ul class="publications">
+            <li><a href="https://www.amazon.com/dp/098207171X">Music and Humanity</a><span class="pub-date">Vol. 2 · Drexel University<br>2009</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section class="detail-section publication-section">
+      <h2 class="section-label">Book reviews</h2>
+      <div class="publication-group">
+        <div class="publication-block">
+          <h3 class="publication-name">Library Journal</h3>
+          <ul class="publications">
+            <li><a href="https://www.libraryjournal.com/review/im-laughing-because-im-crying-a-memoir-1808207">I’m Laughing Because I’m Crying: A Memoir</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section class="detail-section publication-section">
+      <h2 class="section-label">Film criticism &amp; interviews</h2>
+      <div class="publication-group">
+        <div class="publication-block">
+          <h3 class="publication-name">Cinedork</h3>
+          <ul class="publications">
+            <li><a href="https://web.archive.org/web/20160427071524/http://cinedork.com/2012/06/18/review-lola-versus/">Review: Lola Versus</a><span class="pub-date"><time datetime="2012-06-18">Jun 18, 2012</time></span></li>
+            <li><a href="https://web.archive.org/web/20160411071632/http://cinedork.com/2012/05/30/what-to-expect-when-youre-expecting-moonrise-kingdom/">What to Expect When You’re Expecting Moonrise Kingdom</a><span class="pub-date"><time datetime="2012-05-30">May 30, 2012</time></span></li>
+            <li><a href="https://web.archive.org/web/20160414191429/http://cinedork.com/2012/02/01/interview-andrea-von-foerster-chronicle-soundtrack/">Interview: Andrea von Foerster – Chronicle Soundtrack</a><span class="pub-date"><time datetime="2012-02-01">Feb 1, 2012</time></span></li>
+            <li><a href="https://web.archive.org/web/20160415001033/http://cinedork.com/2010/08/10/theconcert/">Review – The Concert (Film and Soundtrack)</a><span class="pub-date"><time datetime="2010-08-10">Aug 10, 2010</time></span></li>
+          </ul>
+          <p class="publication-note">These archived articles display the erroneous byline “Mike” rather than Mark.</p>
+        </div>
+        <div class="publication-block">
+          <h3 class="publication-name">The Elitist Magazine</h3>
+          <ul class="publications">
+            <li><a href="https://web.archive.org/web/20110202090403/http://elitistmagazine.com/featured-articles/philip-seymour-hoffman%E2%80%99s-directorial-debut-in-jack-goes-boating/">Philip Seymour Hoffman’s Directorial Debut in Jack Goes Boating</a><span class="pub-date"><time datetime="2010-09-28">Sep 28, 2010</time></span></li>
+            <li><a href="https://web.archive.org/web/20110202151902/http://elitistmagazine.com/featured-articles/bourdain-fellini-and-rome-in-bw-but-is-it-%E2%80%9Cla-dolce-vita%E2%80%9D/">Bourdain, Fellini, and Rome in, But is it “La Dolce Vita”?</a><span class="pub-date"><time datetime="2010-08-17">Aug 17, 2010</time></span></li>
+            <li><a href="https://web.archive.org/web/20110202152323/http://elitistmagazine.com/featured-articles/whats-nietzsche-got-to-do-with-the-red-shoes/">What’s Nietzsche got to do with The Red Shoes?</a><span class="pub-date"><time datetime="2010-08-16">Aug 16, 2010</time></span></li>
+            <li><a href="https://web.archive.org/web/20110202150935/http://elitistmagazine.com/featured-articles/sex-nuns-and-black-narcissus/">Sex, Nuns, and Black Narcissus</a><span class="pub-date"><time datetime="2010-08-05">Aug 5, 2010</time></span></li>
+            <li><a href="https://web.archive.org/web/20110202093849/http://elitistmagazine.com/featured-articles/alainresnaiswildgrass/">A Perfect Day for Alain Resnais’ “Wild Grass”</a><span class="pub-date"><time datetime="2010-07-21">Jul 21, 2010</time></span></li>
+            <li><a href="https://web.archive.org/web/20110202184009/http://elitistmagazine.com/featured-articles/the-cinematic-feast-of-i-am-love/">The Cinematic Feast of “I Am Love”</a><span class="pub-date"><time datetime="2010-07-06">Jul 6, 2010</time></span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section class="detail-section publication-section">
+      <h2 class="section-label">Cultural journalism</h2>
+      <div class="publication-group">
+        <div class="publication-block">
+          <h3 class="publication-name">Correspondence Corner</h3>
+          <ul class="publications">
+            <li><a href="https://web.archive.org/web/20160421003645/http://gened.temple.edu/correspondence-corner-mark/2011/06/19/re-joyce-at-the-rosenbach-museum/">Re-Joyce at the Rosenbach Museum</a><span class="pub-date"><time datetime="2011-06-19">Jun 19, 2011</time></span></li>
+            <li><a href="https://web.archive.org/web/20160520013646/https://gened.temple.edu/correspondence-corner-mark/2011/06/03/171/">“Vigil”: A First-Timers’ Visit to the Lantern Theatre Company</a><span class="pub-date"><time datetime="2011-06-03">Jun 3, 2011</time></span></li>
+            <li><a href="https://web.archive.org/web/20160520014025/https://gened.temple.edu/correspondence-corner-mark/2011/05/22/yo-adrienneeeee-or-a-visit-to-the-philadelphia-museum-of-art/">Yo Adrienneeeee! (or a Visit to the Philadelphia Museum of Art)</a><span class="pub-date"><time datetime="2011-05-22">May 22, 2011</time></span></li>
+            <li><a href="https://web.archive.org/web/20160519233743/http://gened.temple.edu/correspondence-corner-mark/2011/04/17/we-real-cool-at-penn-museum-of-archaeology-and-anthropology/">We Real Cool at Penn Museum of Archaeology and Anthropology</a><span class="pub-date"><time datetime="2011-04-17">Apr 17, 2011</time></span></li>
+            <li><a href="https://archive.ph/Hulj2">Finding the Simeone Foundation</a><span class="pub-date"><time datetime="2011-03-31">Mar 31, 2011</time></span></li>
+            <li><a href="https://web.archive.org/web/20110720033704/http://gened.temple.edu/correspondence-corner-mark/2011/03/21/sherman-alexie-at-the-free-library-of-philadelphia/">Sherman Alexie at the Free Library of Philadelphia</a><span class="pub-date"><time datetime="2011-03-21">Mar 21, 2011</time></span></li>
+            <li><a href="https://web.archive.org/web/20160519235409/http://gened.temple.edu/correspondence-corner-mark/2011/03/06/a-piece-on-the-philadelphia-orchestra-in-two-movements/">A Piece on the Philadelphia Orchestra in Two Movements (Part 1 of 2)</a><span class="pub-date"><time datetime="2011-03-06">Mar 6, 2011</time></span></li>
+            <li><a href="https://web.archive.org/web/20150708054816/https://gened.temple.edu/correspondence-corner-mark/2011/02/23/the-art-of-the-american-soldier-at-the-national-constitution-center/">The Art of the American Soldier at the National Constitution Center</a><span class="pub-date"><time datetime="2011-02-23">Feb 23, 2011</time></span></li>
+            <li><a href="https://web.archive.org/web/20150707194123/http://gened.temple.edu/correspondence-corner-mark/2011/02/09/a-three-hour-tour-to-the-franklin-institute/">A Three-Hour Tour to the Franklin Institute</a><span class="pub-date"><time datetime="2011-02-09">Feb 9, 2011</time></span></li>
+            <li><a href="https://web.archive.org/web/20150708051140/https://gened.temple.edu/correspondence-corner-mark/2011/01/31/an-informal-introduction/">A(n) (in)formal introduction</a><span class="pub-date"><time datetime="2011-01-31">Jan 31, 2011</time></span></li>
+          </ul>
+          <p class="publication-note">Temple University · Philadelphia Experience (GenED PEX)</p>
+        </div>
+      </div>
+    </section>
+    <section class="detail-section publication-section">
+      <h2 class="section-label">Scholarship</h2>
+      <div class="publication-group">
+        <div class="publication-block">
+          <h3 class="publication-name">American Musicological Society</h3>
+          <ul class="publications">
+            <li><a href="https://case.edu/artsci/music/sites/default/files/2020-08/AMS%20Boston%202019%20Abstracts_0.pdf#page=91">Jacques Demy’s and Michel Legrand’s <em>The Umbrellas of Cherbourg</em>: French Opera for the Cinema</a><span class="pub-date">Conference abstract<br>2019</span></li>
+          </ul>
+        </div>
+        <div class="publication-block">
+          <h3 class="publication-name">Pacific Ancient and Modern Language Association (PAMLA)</h3>
+          <ul class="publications">
+            <li><span class="pub-title">Conference presentation on film music in Jean-Luc Godard’s <em>Weekend</em></span><span class="pub-date">November 2017</span></li>
+          </ul>
+          <p class="publication-note">115th Annual Conference · Chaminade University, Honolulu, Hawai‘i. <a href="https://www.pamla.org/news_archive/2017-pamla-conference/">Conference information</a>.</p>
+        </div>
+        <div class="publication-block">
+          <h3 class="publication-name">UC Riverside</h3>
+          <ul class="publications">
+            <li><a href="https://escholarship.org/uc/item/4zw6k467">The Sound of the Nouvelle Vague: Politics and Conflict in the Film Music of Antoine Duhamel</a><span class="pub-date">Master’s thesis<br>2017</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section class="detail-section publication-section">
+      <h2 class="section-label">Research contributions</h2>
+      <div class="publication-group">
+        <div class="publication-block">
+          <h3 class="publication-name">Cambridge University Press</h3>
+          <ul class="publications">
+            <li><a href="https://www.cambridge.org/core/books/abs/faure-studies/lux-aeterna/47536B75AD5137170DC23197B33CE590">Lux aeterna: Fauré’s Messe de Requiem, Op. 48</a><span class="pub-date">2021</span></li>
+          </ul>
+          <p class="publication-note">Research assistance for Byron Adams’s chapter in <em>Fauré Studies</em>; credited in the acknowledgments.</p>
+        </div>
+      </div>
+    </section>
+    <section class="detail-section publication-section">
+      <h2 class="section-label">Editorial experience</h2>
+      <div class="publication-group">
+        <div class="publication-block">
+          <h3 class="publication-name">Hyphen</h3>
+          <ul class="publications">
+            <li><span class="pub-title">Managing Editor</span><span class="pub-date">Temple University<br>2011</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section class="detail-section publication-section">
+      <h2 class="section-label">Inquiries</h2>
+      <div class="publication-group">
         <p>For writing commissions, editorial inquiries, or collaborations, <a class="text-link" href="mailto:mark@mailo.eu">email Mark</a>.</p>
       </div>
     </section>

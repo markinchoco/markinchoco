@@ -3,43 +3,258 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Conducting performances and recordings by Mark Inchoco.">
+  <meta name="description" content="Conducting appointments, engagements, and repertoire by Mark Inchoco.">
   <meta name="theme-color" content="#ffffff">
   <title>Conducting — Mark Inchoco</title>
   <link rel="stylesheet" href="style.css">
+  <style>
+    .conducting-page .section-label { font-weight: 700; text-transform: uppercase; letter-spacing: .08em; font-size: 12px; color: #232323; }
+    .conducting-page .record-note { font-family: var(--sans); color: #454545; font-size: 14px; line-height: 1.6; margin-bottom: 20px; }
+    .conducting-page .engagement { padding: 0 0 19px; margin: 0 0 19px; border-bottom: 1px solid var(--line); }
+    .conducting-page .engagement:last-child { border: 0; padding-bottom: 0; margin-bottom: 0; }
+    .conducting-page .engagement h3 { font: 400 25px/1.3 var(--serif); letter-spacing: -.025em; }
+    .conducting-page .engagement .role { font: 600 14px/1.5 var(--sans); margin: 5px 0; }
+    .conducting-page .engagement p { font-size: 16px; }
+    .conducting-page .source-link { font: 400 13px/1.6 var(--sans); display: inline-block; margin-top: 5px; }
+    .conducting-page .archive-year { margin: 28px 0 11px; font: 400 28px/1.2 var(--serif); letter-spacing: -.025em; }
+    .conducting-page .archive-year:first-of-type { margin-top: 0; }
+    .conducting-page .appearance { display: grid; grid-template-columns: 112px minmax(0, 1fr); gap: 14px; border-top: 1px solid #e3e3e3; padding: 12px 0; }
+    .conducting-page .appearance time { font: 600 13px/1.8 var(--sans); color: #333; font-variant-numeric: tabular-nums; }
+    .conducting-page .repertoire { margin: 0; padding: 0; list-style: none; }
+    .conducting-page .repertoire li { line-height: 1.5; font-size: 16px; margin-bottom: 5px; }
+    .conducting-page .repertoire li:last-child { margin-bottom: 0; }
+    .conducting-page .composer { font-weight: 700; }
+    .conducting-page .repertoire a { font: 400 13px/1.5 var(--sans); }
+    .conducting-page .cv-list { margin: 0; padding: 0; list-style: none; }
+    .conducting-page .cv-list li { display: grid; grid-template-columns: 112px minmax(0, 1fr); gap: 14px; border-top: 1px solid var(--line); padding: 11px 0; align-items: baseline; font-size: 16px; line-height: 1.5; }
+    .conducting-page .cv-list li:first-child { border: 0; padding-top: 0; }
+    .conducting-page .cv-date { font: 600 13px/1.7 var(--sans); color: #333; }
+    .conducting-page .cv-note { color: #484848; font: 400 14px/1.6 var(--sans); margin-top: 4px; }
+    .conducting-page .cv-subhead { font: 400 23px/1.3 var(--serif); margin-bottom: 12px; }
+    .conducting-page .cv-subhead:not(:first-child) { margin-top: 23px; }
+    @media(max-width: 500px) { .conducting-page .cv-list li { grid-template-columns: 1fr; gap: 3px; } }
+    @media(max-width: 500px) { .conducting-page .appearance { grid-template-columns: 1fr; gap: 3px; } .conducting-page .archive-year { margin-top: 24px; } }
+  </style>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header class="site-header wrap">
     <a class="wordmark" href="index.html">Mark Inchoco</a>
-    <nav aria-label="Main navigation"><a href="index.html">About</a><a href="writing.html">Writing</a><a href="composition.html">Composition</a><a href="conducting.html" aria-current="page">Conducting</a><a href="music.html">Music</a><a href="contact.html">Contact</a></nav>
+    <nav aria-label="Main navigation"><a href="index.html">About</a><a href="writing.html">Writing</a><a href="composition.html">Composition</a><a href="conducting.html" aria-current="page">Conducting</a><a href="music.html">Music</a><a href="media.html">Press &amp; Media</a><a href="contact.html">Contact</a></nav>
   </header>
-  <main class="wrap" id="main">
+  <main class="wrap conducting-page" id="main">
 
     <section class="page-heading">
       <h1>Conducting</h1>
       <p class="lead">Orchestral performance and the interpretation of new music.</p>
-      <p>Mark Inchoco regularly leads the Orchestra Society of Philadelphia in premiering new works and has guest conducted the Lower Merion Symphony and UC Riverside Chamber Opera. He studied conducting with Myron Moss, Mark Gigliotti, and Robert Schiavinato.</p>
+      <p>Mark Inchoco is assistant conductor of the Lower Merion Symphony and a regular guest conductor of the Orchestra Society of Philadelphia. His experience spans orchestral repertoire, contemporary music, and opera.</p>
     </section>
     <section class="detail-section">
-      <h2 class="section-label">Selected recordings</h2>
+      <h2 class="section-label">Positions &amp; engagements</h2>
       <div class="entries">
-        <article class="entry">
-          <h3>Debussy — <em>La Petite Suite</em>, IV. Ballet</h3>
-          <p class="meta">Orchestra Society of Philadelphia</p>
-          <a class="text-link" href="https://www.youtube.com/watch?v=a8Zn6X3A8iY" target="_blank" rel="noopener noreferrer">Watch performance</a>
+        <article class="engagement">
+          <h3>Lower Merion Symphony</h3>
+          <p class="role">Assistant conductor · 2021–present</p>
+          <p>Debut concert: Bruckner — <em>Symphony No. 8.</em></p>
+          <a class="source-link" href="https://lowermerionsymphony.org/meet-the-musicians/" target="_blank" rel="noopener noreferrer">Orchestra roster</a>
         </article>
-        <article class="entry">
-          <h3>Bruckner — Symphony No. 8</h3>
-          <p class="meta">Lower Merion Symphony Orchestra</p>
-          <a class="text-link" href="https://www.youtube.com/watch?v=JhXmjoYNUP4" target="_blank" rel="noopener noreferrer">Watch performance</a>
+        <article class="engagement">
+          <h3>Orchestra Society of Philadelphia</h3>
+          <p class="role">Regular guest conductor · 2013–present</p>
+          <a class="source-link" href="https://orchestrasociety.org/conductors-and-soloists/" target="_blank" rel="noopener noreferrer">Conductors and soloists</a>
         </article>
-        <article class="entry">
-          <h3>Haydn–Brahms — <em>Variations on a Theme by Haydn</em>, Finale</h3>
-          <p class="meta">Orchestra Society of Philadelphia</p>
-          <a class="text-link" href="https://www.youtube.com/watch?v=ILnVq4gua6g" target="_blank" rel="noopener noreferrer">Watch performance</a>
+        <article class="engagement">
+          <h3>Hollywood Studio Chamber Orchestra</h3>
+          <p class="role">Guest conductor · 2026</p>
+        </article>
+        <article class="engagement">
+          <h3>University of California, Riverside Micro Opera Ensemble</h3>
+          <p class="role">Music director · 2019</p>
+          <p><em>An Evening of Micro-Operas: A Workshop Performance</em> — new short operas by student composers, 2018–19 season.</p>
+          <a class="source-link" href="https://medium.com/chass-news/diy-opera-bf159f0cb0ff" target="_blank" rel="noopener noreferrer">UC Riverside feature</a>
+        </article>
+        <article class="engagement">
+          <h3>Ambler Symphony Orchestra</h3>
+          <p class="role">Cover conductor · 2014</p>
+        </article>
+        <article class="engagement">
+          <h3>South Jersey Pops Orchestra</h3>
+          <p class="role">Assistant conductor · 2013–2014</p>
+        </article>
+        <article class="engagement">
+          <h3>Drexel University Concert Band</h3>
+          <p class="role">Rehearsal conductor · 2009</p>
         </article>
       </div>
+    </section>
+    <section class="detail-section">
+      <h2 class="section-label">Conducting studies</h2>
+      <div class="entries">
+        <article class="engagement">
+          <h3>Reading Symphony Orchestra Association Masterclass</h3>
+          <p class="role">Conducting participant · 2026</p>
+        </article>
+        <h3 class="cv-subhead">Teachers</h3>
+        <ul class="cv-list">
+          <li><span class="cv-date">2026</span><span>Jorge Mester</span></li>
+          <li><span class="cv-date">2026</span><span>Andrew Constantine</span></li>
+          <li><span class="cv-date">2026</span><span>Angel Velez</span></li>
+          <li><span class="cv-date">2013–present</span><span>Mark Gigliotti</span></li>
+          <li><span class="cv-date">2013–present</span><span>Robert Schiavinato</span></li>
+          <li><span class="cv-date">2008–2009</span><span>Myron Moss</span></li>
+        </ul>
+        <h3 class="cv-subhead">Mentorship</h3>
+        <p>Sir Simon Rattle · Paavo Järvi</p>
+      </div>
+    </section>
+    <section class="detail-section">
+      <h2 class="section-label">Conducting repertoire</h2>
+      <div class="entries">
+        <p class="record-note">Orchestra Society of Philadelphia · 23 documented rehearsal dates · 48 repertoire entries, 2013–2026. This is a record of conducting sessions, not a list of public concerts. <a href="https://orchestrasociety.org/archive/" target="_blank" rel="noopener noreferrer">Orchestra archive</a></p>
+        <h3 class="archive-year">2026</h3>
+        <article class="appearance"><time datetime="2026-11-13">Nov 13</time><ul class="repertoire">
+          <li><span class="composer">Elgar</span> — <em>Enigma Variations</em></li>
+          <li><span class="composer">Smetana</span> — <em>The Moldau</em></li>
+        </ul></article>
+        <article class="appearance"><time datetime="2026-05-22">May 22</time><ul class="repertoire">
+          <li><span class="composer">Mendelssohn</span> — <em>Octet</em></li>
+          <li><span class="composer">Tchaikovsky</span> — <em>Souvenir de Florence</em></li>
+        </ul></article>
+        <article class="appearance"><time datetime="2026-03-27">Mar 27</time><ul class="repertoire">
+          <li><span class="composer">Brahms</span> — <em>Violin Concerto in D, Op. 77</em></li>
+        </ul></article>
+        <h3 class="archive-year">2025</h3>
+        <article class="appearance"><time datetime="2025-08-22">Aug 22</time><ul class="repertoire">
+          <li><span class="composer">Beethoven</span> — <em>Coriolanus Overture</em></li>
+          <li><span class="composer">Brahms</span> — <em>Symphony No. 1</em></li>
+        </ul></article>
+        <article class="appearance"><time datetime="2025-07-18">Jul 18</time><ul class="repertoire">
+          <li><span class="composer">Mozart</span> — <em>Symphony No. 40</em></li>
+        </ul></article>
+        <article class="appearance"><time datetime="2025-03-14">Mar 14</time><ul class="repertoire">
+          <li><span class="composer">Beethoven</span> — <em>Symphony No. 7</em></li>
+        </ul></article>
+        <h3 class="archive-year">2024</h3>
+        <article class="appearance"><time datetime="2024-12-20">Dec 20</time><ul class="repertoire">
+          <li><span class="composer">Fauré</span> — <em>Pelléas et Mélisande Suite, Op. 80</em></li>
+          <li><span class="composer">Debussy</span> — <em>Petite Suite</em></li>
+        </ul></article>
+        <article class="appearance"><time datetime="2024-06-28">Jun 28</time><ul class="repertoire">
+          <li><span class="composer">Gershwin</span> — <em>Rhapsody in Blue</em></li>
+        </ul></article>
+        <article class="appearance"><time datetime="2024-03-01">Mar 1</time><ul class="repertoire">
+          <li><span class="composer">Brahms</span> — <em>Symphony No. 4</em></li>
+          <li><span class="composer">Brahms</span> — <em>Variations on a Theme by Haydn</em></li>
+        </ul></article>
+        <h3 class="archive-year">2023</h3>
+        <article class="appearance"><time datetime="2023-07-21">Jul 21</time><ul class="repertoire">
+          <li><span class="composer">Milhaud</span> — <em>Saudades do Brasil</em></li>
+          <li><span class="composer">Satie</span> — <em>Jack in the Box</em></li>
+          <li><span class="composer">Haydn</span> — <em>Trumpet Concerto in E-flat major</em></li>
+        </ul></article>
+        <h3 class="archive-year">2022</h3>
+        <article class="appearance"><time datetime="2022-06-17">Jun 17</time><ul class="repertoire">
+          <li><span class="composer">Mozart</span> — <em>Symphony No. 29</em></li>
+          <li><span class="composer">Mozart</span> — <em>Violin Concerto No. 4</em></li>
+        </ul></article>
+        <h3 class="archive-year">2021</h3>
+        <article class="appearance"><time datetime="2021-12-10">Dec 10</time><ul class="repertoire">
+          <li><span class="composer">Tchaikovsky</span> — <em>Symphony No. 6</em></li>
+        </ul></article>
+        <h3 class="archive-year">2019</h3>
+        <article class="appearance"><time datetime="2019-09-20">Sep 20</time><ul class="repertoire">
+          <li><span class="composer">Bunker</span> — <em>Desert Empress - Scenes from Mt. Whitney</em></li>
+          <li><span class="composer">Bunker</span> — <em>Music for Jinxy Jenkins &amp; Lucky Lou</em></li>
+          <li><span class="composer">Inchoco</span> — <em>Fanfare for Marika</em></li>
+          <li><span class="composer">Sibelius</span> — <em>Symphony No. 1</em></li>
+        </ul></article>
+        <h3 class="archive-year">2018</h3>
+        <article class="appearance"><time datetime="2018-08-17">Aug 17</time><ul class="repertoire">
+          <li><span class="composer">Bizet</span> — <em>Carmen Suites (1 and 2)</em></li>
+          <li><span class="composer">Gaëll Lozac’h</span> — <em>Des monts aux canyons</em> <a href="https://gaelllozach.wixsite.com/monsite/biographie" target="_blank" rel="noopener noreferrer">(commissioned work)</a></li>
+          <li><span class="composer">Saint-Saëns</span> — <em>Danse macabre</em></li>
+        </ul></article>
+        <h3 class="archive-year">2017</h3>
+        <article class="appearance"><time datetime="2017-09-15">Sep 15</time><ul class="repertoire">
+          <li><span class="composer">Elgar</span> — <em>Enigma Variations, Op. 36</em></li>
+          <li><span class="composer">Gibson</span> — <em>Watercolor and Blue Sky</em></li>
+        </ul></article>
+        <h3 class="archive-year">2016</h3>
+        <article class="appearance"><time datetime="2016-08-19">Aug 19</time><ul class="repertoire">
+          <li><span class="composer">Williams</span> — <em>Star Wars Episode VII: The Force Awakens (Suite for Orchestra)</em></li>
+          <li><span class="composer">Labor</span> — <em>Yes: Concerto for Trumpet and Orchestra</em></li>
+        </ul></article>
+        <h3 class="archive-year">2015</h3>
+        <article class="appearance"><time datetime="2015-09-18">Sep 18</time><ul class="repertoire">
+          <li><span class="composer">Wagner</span> — <em>Tannhäuser Overture</em></li>
+          <li><span class="composer">Bunker</span> — <em>Tales of the Silver Arrow</em></li>
+          <li><span class="composer">Lee</span> — <em>Sneaky Mouse Runs</em></li>
+          <li><span class="composer">Dubeau</span> — <em>Highway One (Guitar Concerto)</em> — Leilani Dade, guitar <a href="https://www.christiandubeau.com/2013---2015" target="_blank" rel="noopener noreferrer">(composer’s archive)</a></li>
+        </ul></article>
+        <h3 class="archive-year">2014</h3>
+        <article class="appearance"><time datetime="2014-09-12">Sep 12</time><ul class="repertoire">
+          <li><span class="composer">Bartók</span> — <em>The Miraculous Mandarin</em></li>
+        </ul></article>
+        <article class="appearance"><time datetime="2014-08-01">Aug 1</time><ul class="repertoire">
+          <li><span class="composer">Stravinsky</span> — <em>L&#x27;Histoire du soldat Suite</em></li>
+        </ul></article>
+        <article class="appearance"><time datetime="2014-05-30">May 30</time><ul class="repertoire">
+          <li><span class="composer">Zelenka</span> — <em>Sinfonia concertante in A minor</em></li>
+          <li><span class="composer">Vivaldi</span> — <em>Concerto in G minor for Two Recorders, Oboe and Violin</em></li>
+          <li><span class="composer">Bach</span> — <em>Harpsichord Concerto No. 1 in D minor</em></li>
+        </ul></article>
+        <h3 class="archive-year">2013</h3>
+        <article class="appearance"><time datetime="2013-11-22">Nov 22</time><ul class="repertoire">
+          <li><span class="composer">Strauss</span> — <em>Die Fledermaus Overture</em></li>
+          <li><span class="composer">Vaughan Williams</span> — <em>Symphony No. 4</em></li>
+        </ul></article>
+        <article class="appearance"><time datetime="2013-08-02">Aug 2</time><ul class="repertoire">
+          <li><span class="composer">Haydn</span> — <em>Trumpet Concerto</em></li>
+          <li><span class="composer">Haydn</span> — <em>Symphony No. 102</em></li>
+          <li><span class="composer">Haydn</span> — <em>Symphony No. 94, &quot;Surprise&quot;</em></li>
+        </ul></article>
+        <article class="appearance"><time datetime="2013-03-29">Mar 29</time><ul class="repertoire">
+          <li><span class="composer">Beethoven</span> — <em>King Stephen Overture</em></li>
+          <li><span class="composer">Liszt</span> — <em>Piano Concerto No. 1</em></li>
+          <li><span class="composer">Mozart</span> — <em>Die Zauberflöte Overture</em></li>
+        </ul></article>
+      </div>
+    </section>
+    <section class="detail-section">
+      <h2 class="section-label">Education &amp; teaching</h2>
+      <div class="entries">
+        <article class="engagement">
+          <h3>M.A. in Historical Musicology</h3>
+          <p class="role">University of California, Riverside</p>
+        </article>
+        <article class="engagement">
+          <h3>Music in Movies and Television</h3>
+          <p class="role">Instructor of record · 2016–2021</p>
+          <p class="cv-note">University of California, Riverside</p>
+        </article>
+        <article class="engagement">
+          <h3>Basic Musical Concepts</h3>
+          <p class="role">Teaching assistant · 2015–2017</p>
+          <p class="cv-note">University of California, Riverside</p>
+        </article>
+      </div>
+    </section>
+    <section class="detail-section">
+      <h2 class="section-label">Awards &amp; honors</h2>
+      <div class="entries">
+        <ul class="cv-list">
+          <li><span class="cv-date">2024, 2025</span><div><strong>Illuminate the Arts Grant</strong><p class="cv-note">City of Philadelphia</p></div></li>
+          <li><span class="cv-date">2020</span><div><strong>Denis Diderot Artist-in-Residence Award</strong><p class="cv-note">Château d’Orquevaux</p></div></li>
+          <li><span class="cv-date">2019</span><div><strong>Lauréat</strong><p class="cv-note">Cité Internationale des Arts</p></div></li>
+          <li><span class="cv-date">2019</span><div><strong>Keitel-Palisca Grant</strong><p class="cv-note">American Musicological Society</p></div></li>
+          <li><span class="cv-date">2014</span><div><strong>Chancellor’s Distinguished Fellowship</strong><p class="cv-note">University of California, Riverside</p></div></li>
+          <li><span class="cv-date">2008</span><div><strong>A.J. Drexel Presidential Scholarship</strong><p class="cv-note">Drexel University</p></div></li>
+        </ul>
+      </div>
+    </section>
+    <section class="detail-section">
+      <h2 class="section-label">Languages</h2>
+      <div class="prose"><p>English (native) · French (fluent) · German (intermediate) · Italian (intermediate)</p></div>
     </section>
     <section class="detail-section">
       <h2 class="section-label">Bookings</h2>
