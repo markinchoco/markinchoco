@@ -24,6 +24,9 @@
     .conducting-page .repertoire li { line-height: 1.5; font-size: 16px; margin-bottom: 5px; }
     .conducting-page .repertoire li:last-child { margin-bottom: 0; }
     .conducting-page .composer { font-weight: 700; }
+    .conducting-page .soloist { display: block; font: 500 14px/1.5 var(--sans); color: #454545; margin: 2px 0 6px; }
+    .conducting-page .lms-repertoire li { border-top: 1px solid var(--line); padding: 9px 0; margin: 0; }
+    .conducting-page .lms-repertoire li:first-child { border-top: 0; padding-top: 0; }
     .conducting-page .repertoire a { font: 400 13px/1.5 var(--sans); }
     .conducting-page .cv-list { margin: 0; padding: 0; list-style: none; }
     .conducting-page .cv-list li { display: grid; grid-template-columns: 112px minmax(0, 1fr); gap: 14px; border-top: 1px solid var(--line); padding: 11px 0; align-items: baseline; font-size: 16px; line-height: 1.5; }
@@ -108,7 +111,28 @@
       </div>
     </section>
     <section class="detail-section">
-      <h2 class="section-label">Conducting repertoire</h2>
+      <h2 class="section-label">Lower Merion Symphony repertoire</h2>
+      <div class="entries">
+        <p class="record-note">Rehearsal repertoire · Assistant conductor. Works rehearsed with the orchestra, not necessarily performed in concert.</p>
+        <ul class="repertoire lms-repertoire">
+          <li><span class="composer">Beethoven</span> — <em>Symphonies Nos. 5, 6, 7 and 9</em></li>
+          <li><span class="composer">Berlioz</span> — <em>Harold in Italy</em></li>
+          <li><span class="composer">Bruckner</span> — <em>Symphony No. 8</em></li>
+          <li><span class="composer">Mozart</span> — <em>Symphony No. 41</em></li>
+          <li><span class="composer">Rimsky-Korsakov</span> — <em>Scheherazade</em></li>
+          <li><span class="composer">Schumann</span> — <em>Symphony No. 1</em></li>
+          <li><span class="composer">Schumann</span> — <em>Cello Concerto</em><span class="soloist">John Koen, cello</span></li>
+          <li><span class="composer">Sibelius</span> — <em>Symphony No. 5</em></li>
+          <li><span class="composer">Sibelius</span> — <em>Finlandia</em></li>
+          <li><span class="composer">Johann Strauss II</span> — <em>Die Fledermaus Overture</em></li>
+          <li><span class="composer">Tchaikovsky</span> — <em>Swan Lake Suite</em></li>
+          <li><span class="composer">Tchaikovsky</span> — <em>Piano Concerto</em></li>
+          <li><span class="composer">Vaughan Williams</span> — <em>Prelude to the 49th Parallel</em></li>
+        </ul>
+      </div>
+    </section>
+    <section class="detail-section">
+      <h2 class="section-label">Orchestra Society of Philadelphia repertoire</h2>
       <div class="entries">
         <p class="record-note">Orchestra Society of Philadelphia · 23 documented rehearsal dates · 48 repertoire entries, 2013–2026. This is a record of conducting sessions, not a list of public concerts. <a href="https://orchestrasociety.org/archive/" target="_blank" rel="noopener noreferrer">Orchestra archive</a></p>
         <h3 class="archive-year">2026</h3>
@@ -121,7 +145,7 @@
           <li><span class="composer">Tchaikovsky</span> — <em>Souvenir de Florence</em></li>
         </ul></article>
         <article class="appearance"><time datetime="2026-03-27">Mar 27</time><ul class="repertoire">
-          <li><span class="composer">Brahms</span> — <em>Violin Concerto in D, Op. 77</em></li>
+          <li><span class="composer">Brahms</span> — <em>Violin Concerto in D, Op. 77</em><span class="soloist">Sendi Vartanovi, violin</span></li>
         </ul></article>
         <h3 class="archive-year">2025</h3>
         <article class="appearance"><time datetime="2025-08-22">Aug 22</time><ul class="repertoire">
@@ -140,7 +164,7 @@
           <li><span class="composer">Debussy</span> — <em>Petite Suite</em></li>
         </ul></article>
         <article class="appearance"><time datetime="2024-06-28">Jun 28</time><ul class="repertoire">
-          <li><span class="composer">Gershwin</span> — <em>Rhapsody in Blue</em></li>
+          <li><span class="composer">Gershwin</span> — <em>Rhapsody in Blue</em><span class="soloist">Kiyeon Lee, piano</span></li>
         </ul></article>
         <article class="appearance"><time datetime="2024-03-01">Mar 1</time><ul class="repertoire">
           <li><span class="composer">Brahms</span> — <em>Symphony No. 4</em></li>
@@ -150,12 +174,12 @@
         <article class="appearance"><time datetime="2023-07-21">Jul 21</time><ul class="repertoire">
           <li><span class="composer">Milhaud</span> — <em>Saudades do Brasil</em></li>
           <li><span class="composer">Satie</span> — <em>Jack in the Box</em></li>
-          <li><span class="composer">Haydn</span> — <em>Trumpet Concerto in E-flat major</em></li>
+          <li><span class="composer">Haydn</span> — <em>Trumpet Concerto in E-flat major</em><span class="soloist">Kris Alutius, trumpet</span></li>
         </ul></article>
         <h3 class="archive-year">2022</h3>
         <article class="appearance"><time datetime="2022-06-17">Jun 17</time><ul class="repertoire">
           <li><span class="composer">Mozart</span> — <em>Symphony No. 29</em></li>
-          <li><span class="composer">Mozart</span> — <em>Violin Concerto No. 4</em></li>
+          <li><span class="composer">Mozart</span> — <em>Violin Concerto No. 4</em><span class="soloist">Taisiya Losmakova, violin</span></li>
         </ul></article>
         <h3 class="archive-year">2021</h3>
         <article class="appearance"><time datetime="2021-12-10">Dec 10</time><ul class="repertoire">
@@ -182,14 +206,14 @@
         <h3 class="archive-year">2016</h3>
         <article class="appearance"><time datetime="2016-08-19">Aug 19</time><ul class="repertoire">
           <li><span class="composer">Williams</span> — <em>Star Wars Episode VII: The Force Awakens (Suite for Orchestra)</em></li>
-          <li><span class="composer">Labor</span> — <em>Yes: Concerto for Trumpet and Orchestra</em></li>
+          <li><span class="composer">Labor</span> — <em>Yes: Concerto for Trumpet and Orchestra</em><span class="soloist">Scott Marino, trumpet</span></li>
         </ul></article>
         <h3 class="archive-year">2015</h3>
         <article class="appearance"><time datetime="2015-09-18">Sep 18</time><ul class="repertoire">
           <li><span class="composer">Wagner</span> — <em>Tannhäuser Overture</em></li>
           <li><span class="composer">Bunker</span> — <em>Tales of the Silver Arrow</em></li>
           <li><span class="composer">Lee</span> — <em>Sneaky Mouse Runs</em></li>
-          <li><span class="composer">Dubeau</span> — <em>Highway One (Guitar Concerto)</em> — Leilani Dade, guitar <a href="https://www.christiandubeau.com/2013---2015" target="_blank" rel="noopener noreferrer">(composer’s archive)</a></li>
+          <li><span class="composer">Dubeau</span> — <em>Highway One (Guitar Concerto)</em><span class="soloist">Leilani Dade, guitar <a href="https://www.christiandubeau.com/2013---2015" target="_blank" rel="noopener noreferrer">(composer’s archive)</a></span></li>
         </ul></article>
         <h3 class="archive-year">2014</h3>
         <article class="appearance"><time datetime="2014-09-12">Sep 12</time><ul class="repertoire">
@@ -201,7 +225,7 @@
         <article class="appearance"><time datetime="2014-05-30">May 30</time><ul class="repertoire">
           <li><span class="composer">Zelenka</span> — <em>Sinfonia concertante in A minor</em></li>
           <li><span class="composer">Vivaldi</span> — <em>Concerto in G minor for Two Recorders, Oboe and Violin</em></li>
-          <li><span class="composer">Bach</span> — <em>Harpsichord Concerto No. 1 in D minor</em></li>
+          <li><span class="composer">Bach</span> — <em>Harpsichord Concerto No. 1 in D minor</em><span class="soloist">Abby Lavecchia, soloist</span></li>
         </ul></article>
         <h3 class="archive-year">2013</h3>
         <article class="appearance"><time datetime="2013-11-22">Nov 22</time><ul class="repertoire">
@@ -209,13 +233,13 @@
           <li><span class="composer">Vaughan Williams</span> — <em>Symphony No. 4</em></li>
         </ul></article>
         <article class="appearance"><time datetime="2013-08-02">Aug 2</time><ul class="repertoire">
-          <li><span class="composer">Haydn</span> — <em>Trumpet Concerto</em></li>
+          <li><span class="composer">Haydn</span> — <em>Trumpet Concerto</em><span class="soloist">Fredrick (Rick) Yiengst, trumpet</span></li>
           <li><span class="composer">Haydn</span> — <em>Symphony No. 102</em></li>
           <li><span class="composer">Haydn</span> — <em>Symphony No. 94, &quot;Surprise&quot;</em></li>
         </ul></article>
         <article class="appearance"><time datetime="2013-03-29">Mar 29</time><ul class="repertoire">
           <li><span class="composer">Beethoven</span> — <em>King Stephen Overture</em></li>
-          <li><span class="composer">Liszt</span> — <em>Piano Concerto No. 1</em></li>
+          <li><span class="composer">Liszt</span> — <em>Piano Concerto No. 1</em><span class="soloist">Kim Barosso, piano</span></li>
           <li><span class="composer">Mozart</span> — <em>Die Zauberflöte Overture</em></li>
         </ul></article>
       </div>
