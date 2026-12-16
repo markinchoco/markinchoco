@@ -6,20 +6,21 @@
   <meta name="description" content="Conducting appointments, engagements, and repertoire by Mark Inchoco.">
   <meta name="theme-color" content="#ffffff">
   <title>Conducting — Mark Inchoco</title>
+  <link rel="preload" href="fonts/lora-regular.woff" as="font" type="font/woff" crossorigin>
   <link rel="stylesheet" href="style.css">
   <style>
-    .conducting-page .section-label { font-weight: 700; text-transform: uppercase; letter-spacing: .08em; font-size: 12px; color: #232323; }
+    .conducting-page .section-label { font-weight: 700; text-transform: uppercase; letter-spacing: .08em; font-size: .875rem; color: #232323; }
     .conducting-page .record-note { font-family: var(--sans); color: #454545; font-size: 14px; line-height: 1.6; margin-bottom: 20px; }
     .conducting-page .engagement { padding: 0 0 19px; margin: 0 0 19px; border-bottom: 1px solid var(--line); }
     .conducting-page .engagement:last-child { border: 0; padding-bottom: 0; margin-bottom: 0; }
     .conducting-page .engagement h3 { font: 400 25px/1.3 var(--serif); letter-spacing: -.025em; }
     .conducting-page .engagement .role { font: 600 14px/1.5 var(--sans); margin: 5px 0; }
     .conducting-page .engagement p { font-size: 16px; }
-    .conducting-page .source-link { font: 400 13px/1.6 var(--sans); display: inline-block; margin-top: 5px; }
+    .conducting-page .source-link { font: 400 .875rem/1.6 var(--sans); display: inline-block; margin-top: 5px; }
     .conducting-page .archive-year { margin: 28px 0 11px; font: 400 28px/1.2 var(--serif); letter-spacing: -.025em; }
     .conducting-page .archive-year:first-of-type { margin-top: 0; }
     .conducting-page .appearance { display: grid; grid-template-columns: 112px minmax(0, 1fr); gap: 14px; border-top: 1px solid #e3e3e3; padding: 12px 0; }
-    .conducting-page .appearance time { font: 600 13px/1.8 var(--sans); color: #333; font-variant-numeric: tabular-nums; }
+    .conducting-page .appearance time { font: 600 .875rem/1.8 var(--sans); color: #333; font-variant-numeric: tabular-nums; }
     .conducting-page .repertoire { margin: 0; padding: 0; list-style: none; }
     .conducting-page .repertoire li { line-height: 1.5; font-size: 16px; margin-bottom: 5px; }
     .conducting-page .repertoire li:last-child { margin-bottom: 0; }
@@ -27,11 +28,11 @@
     .conducting-page .soloist { display: block; font: 500 14px/1.5 var(--sans); color: #454545; margin: 2px 0 6px; }
     .conducting-page .lms-repertoire li { border-top: 1px solid var(--line); padding: 9px 0; margin: 0; }
     .conducting-page .lms-repertoire li:first-child { border-top: 0; padding-top: 0; }
-    .conducting-page .repertoire a { font: 400 13px/1.5 var(--sans); }
+    .conducting-page .repertoire a { font: 400 .875rem/1.5 var(--sans); }
     .conducting-page .cv-list { margin: 0; padding: 0; list-style: none; }
     .conducting-page .cv-list li { display: grid; grid-template-columns: 112px minmax(0, 1fr); gap: 14px; border-top: 1px solid var(--line); padding: 11px 0; align-items: baseline; font-size: 16px; line-height: 1.5; }
     .conducting-page .cv-list li:first-child { border: 0; padding-top: 0; }
-    .conducting-page .cv-date { font: 600 13px/1.7 var(--sans); color: #333; }
+    .conducting-page .cv-date { font: 600 .875rem/1.7 var(--sans); color: #333; }
     .conducting-page .cv-note { color: #484848; font: 400 14px/1.6 var(--sans); margin-top: 4px; }
     .conducting-page .cv-subhead { font: 400 23px/1.3 var(--serif); margin-bottom: 12px; }
     .conducting-page .cv-subhead:not(:first-child) { margin-top: 23px; }
@@ -39,26 +40,41 @@
     @media(max-width: 500px) { .conducting-page .appearance { grid-template-columns: 1fr; gap: 3px; } .conducting-page .archive-year { margin-top: 24px; } }
   </style>
 </head>
-<body>
+<body id="top">
   <a class="skip" href="#main">Skip to content</a>
   <header class="site-header wrap">
     <a class="wordmark" href="index.html">Mark Inchoco</a>
-    <nav aria-label="Main navigation"><a href="index.html">About</a><a href="writing.html">Writing</a><a href="composition.html">Composition</a><a href="conducting.html" aria-current="page">Conducting</a><a href="music.html">Music</a><a href="media.html">Press &amp; Media</a><a href="contact.html">Contact</a></nav>
+    <nav aria-label="Main navigation">
+      <a href="index.html">About</a>
+      <a href="writing.html">Writing</a>
+      <a href="composition.html">Composition</a>
+      <a href="conducting.html" aria-current="page">Conducting</a>
+      <a href="music.html">Music</a>
+      <a href="media.html">Press &amp; Media</a>
+      <a href="contact.html">Contact</a>
+    </nav>
   </header>
   <main class="wrap conducting-page" id="main">
 
     <section class="page-heading">
       <h1>Conducting</h1>
-      <p class="lead">Orchestral performance and the interpretation of new music.</p>
-      <p>Mark Inchoco is assistant conductor of the Lower Merion Symphony and a regular guest conductor of the Orchestra Society of Philadelphia. His experience spans orchestral repertoire, contemporary music, and opera.</p>
+      <p class="lead">Mark Inchoco is assistant conductor of the Lower Merion Symphony and a regular guest conductor of the Orchestra Society of Philadelphia.</p>
+      <nav class="contents" aria-label="On this page">
+        <a href="#engagements">Engagements</a>
+        <a href="#studies">Conducting studies</a>
+        <a href="#lower-merion">Lower Merion repertoire</a>
+        <a href="#orchestra-society">Orchestra Society archive</a>
+        <a href="#education">Education</a>
+        <a href="#awards">Awards</a>
+      </nav>
     </section>
-    <section class="detail-section">
+    <section class="detail-section" id="engagements">
       <h2 class="section-label">Positions &amp; engagements</h2>
       <div class="entries">
         <article class="engagement">
           <h3>Lower Merion Symphony</h3>
           <p class="role">Assistant conductor · 2021–present</p>
-          <p>Debut concert: Bruckner — <em>Symphony No. 8.</em></p>
+          <p>Inchoco made his debut with the orchestra conducting Bruckner’s <em>Symphony No. 8</em>.</p>
           <a class="source-link" href="https://lowermerionsymphony.org/meet-the-musicians/" target="_blank" rel="noopener noreferrer">Orchestra roster</a>
         </article>
         <article class="engagement">
@@ -90,9 +106,16 @@
         </article>
       </div>
     </section>
-    <section class="detail-section">
+    <section class="detail-section" id="studies">
       <h2 class="section-label">Conducting studies</h2>
       <div class="entries">
+        <article class="engagement" id="hawaii">
+          <h3>Hawaii International Music Festival</h3>
+          <p class="role">Accepted participant · <time datetime="2027-01-14">January 14</time>–<time datetime="2027-01-18">18, 2027</time></p>
+          <p><em>The Language of Conducting</em> with Andrew Constantine</p>
+          <p class="cv-note">Hilo, Pāhala, and Kona, Hawaiʻi Island</p>
+          <a class="source-link" href="https://www.himusicfestival.com/conducting-workshop" target="_blank" rel="noopener noreferrer">Workshop program</a>
+        </article>
         <article class="engagement">
           <h3>Reading Symphony Orchestra Association Masterclass</h3>
           <p class="role">Conducting participant · 2026</p>
@@ -110,10 +133,10 @@
         <p>Sir Simon Rattle · Paavo Järvi</p>
       </div>
     </section>
-    <section class="detail-section">
+    <section class="detail-section" id="lower-merion">
       <h2 class="section-label">Lower Merion Symphony repertoire</h2>
       <div class="entries">
-        <p class="record-note">Rehearsal repertoire · Assistant conductor. Works rehearsed with the orchestra, not necessarily performed in concert.</p>
+        <p class="record-note">Works Inchoco rehearsed with the orchestra as assistant conductor.</p>
         <ul class="repertoire lms-repertoire">
           <li><span class="composer">Beethoven</span> — <em>Symphonies Nos. 5, 6, 7 and 9</em></li>
           <li><span class="composer">Berlioz</span> — <em>Harold in Italy</em></li>
@@ -131,10 +154,10 @@
         </ul>
       </div>
     </section>
-    <section class="detail-section">
+    <section class="detail-section" id="orchestra-society">
       <h2 class="section-label">Orchestra Society of Philadelphia repertoire</h2>
       <div class="entries">
-        <p class="record-note">Orchestra Society of Philadelphia · 23 documented rehearsal dates · 48 repertoire entries, 2013–2026. This is a record of conducting sessions, not a list of public concerts. <a href="https://orchestrasociety.org/archive/" target="_blank" rel="noopener noreferrer">Orchestra archive</a></p>
+        <p class="record-note">Rehearsal archive · 23 sessions, 2013–2026. <a href="https://orchestrasociety.org/archive/" target="_blank" rel="noopener noreferrer">Orchestra archive</a></p>
         <h3 class="archive-year">2026</h3>
         <article class="appearance"><time datetime="2026-11-13">Nov 13</time><ul class="repertoire">
           <li><span class="composer">Elgar</span> — <em>Enigma Variations</em></li>
@@ -185,7 +208,7 @@
         <article class="appearance"><time datetime="2021-12-10">Dec 10</time><ul class="repertoire">
           <li><span class="composer">Tchaikovsky</span> — <em>Symphony No. 6</em></li>
         </ul></article>
-        <h3 class="archive-year">2019</h3>
+        <h3 id="osp-2019" class="archive-year">2019</h3>
         <article class="appearance"><time datetime="2019-09-20">Sep 20</time><ul class="repertoire">
           <li><span class="composer">Bunker</span> — <em>Desert Empress - Scenes from Mt. Whitney</em></li>
           <li><span class="composer">Bunker</span> — <em>Music for Jinxy Jenkins &amp; Lucky Lou</em></li>
@@ -244,12 +267,17 @@
         </ul></article>
       </div>
     </section>
-    <section class="detail-section">
+    <section class="detail-section" id="education">
       <h2 class="section-label">Education &amp; teaching</h2>
       <div class="entries">
         <article class="engagement">
           <h3>M.A. in Historical Musicology</h3>
           <p class="role">University of California, Riverside</p>
+        </article>
+        <article class="engagement">
+          <h3 aria-label="Bachelor of Arts in English">B.A. in English</h3>
+          <p class="role">Temple University</p>
+          <p class="cv-note">Honors · <em>cum laude</em> · Phi Beta Kappa</p>
         </article>
         <article class="engagement">
           <h3>Music in Movies and Television</h3>
@@ -263,7 +291,7 @@
         </article>
       </div>
     </section>
-    <section class="detail-section">
+    <section class="detail-section" id="awards">
       <h2 class="section-label">Awards &amp; honors</h2>
       <div class="entries">
         <ul class="cv-list">
@@ -288,6 +316,7 @@
   </main>
   <footer class="site-footer wrap">
     <span>© 2026 Mark Inchoco</span>
+    <a href="#top">Back to top</a>
     <a href="mailto:mark@mailo.eu">mark@mailo.eu</a>
   </footer>
 </body>
